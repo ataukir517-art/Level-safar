@@ -37,6 +37,9 @@ button:disabled{opacity:.45;cursor:default}
 .row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
 input{width:9rem;text-align:center;padding:8px}
 </style>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f7a63">
+<link rel="apple-touch-icon" href="icon-192.png">
 </head>
 <body>
 <main id="app"></main>
@@ -166,5 +169,6 @@ function order(t){
 }
 home();
 </script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')</script>
 </body>
 </html>
